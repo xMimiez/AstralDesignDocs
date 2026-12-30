@@ -1,0 +1,19 @@
+id = "story-book"
+name = "Story Book"
+description = "Georgia for reading and Menlo for code, both built into iOS."
+version = "0.0.1"
+platforms = ["ios"]
+
+[faces]
+normal = "Georgia"
+semibold = "Georgia-Bold"
+bold = "Georgia-Bold"
+normal_italic = "Georgia-Italic"
+bold_italic = "Georgia-BoldItalic"
+code = "Menlo-Regular"
+code_bold = "Menlo-Bold"
+heading = "Georgia-Bold"
+
+[[authors]]
+name = "xMimiez"
+id = "0"

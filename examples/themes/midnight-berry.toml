@@ -1,0 +1,24 @@
+id = "midnight-berry"
+name = "Midnight Berry"
+version = "0.0.1"
+description = "Deep plum backgrounds with berry pink accents."
+
+[colors]
+# Discord's colour on the left, yours on the right. AARRGGBB.
+FF5865F2 = "FFE0559B" # blurple: buttons, badges, switches
+FFFBFBFB = "FFFFF0F7" # strong text
+FFEFEFF1 = "FFF6DFEA" # normal text
+FF96979E = "FFB08CA3" # muted text
+FF4D96EE = "FFFF8FC4" # links
+
+[background]
+gradient = ["#2B1026", "#160A1C"]
+
+[tint]
+color = "#E0559B"
+saturation = 0.35
+neutral = 0.3
+
+[[authors]]
+name = "xMimiez"
+id = "0"

@@ -1,0 +1,9 @@
+id = "berry-night"
+name = "Berry Night"
+description = "Short two note beeps for messages, mute, deafen and voice joins."
+version = "0.0.1"
+volume = 0.8
+
+[[authors]]
+name = "xMimiez"
+id = "0"

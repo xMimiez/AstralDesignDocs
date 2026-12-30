@@ -1,0 +1,11 @@
+id = "chunky-lines"
+name = "Chunky Lines"
+description = "Three thick icons to start your own pack from."
+version = "0.0.1"
+
+[[authors]]
+name = "xMimiez"
+id = "0"
+
+[aliases]
+ic_mana_bell_z = "ic_mana_bell"

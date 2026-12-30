@@ -1,0 +1,8 @@
+id = "berry-faces"
+name = "Berry Faces"
+description = "A berry coloured grin, heart and sparkles."
+version = "0.0.1"
+
+[[authors]]
+name = "xMimiez"
+id = "0"

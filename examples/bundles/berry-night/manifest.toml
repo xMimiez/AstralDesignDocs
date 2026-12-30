@@ -1,0 +1,8 @@
+id = "berry-night"
+name = "Berry Night"
+description = "A berry theme with matching icons, emoji, sounds, text and moving lights."
+version = "0.0.1"
+
+[[authors]]
+name = "xMimiez"
+id = "0"

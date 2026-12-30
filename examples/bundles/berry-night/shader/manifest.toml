@@ -1,0 +1,11 @@
+id = "berry-night"
+name = "Berry Night"
+description = "Soft bands of light that slide behind your chats."
+version = "0.0.1"
+colors = ["#E0559B", "#7C4DFF", "#FF8FC4"]
+speed = 1.0
+opacity = 0.45
+
+[[authors]]
+name = "xMimiez"
+id = "0"

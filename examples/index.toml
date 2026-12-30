@@ -1,0 +1,90 @@
+# The list astral downloads. One entry per addon; name, version and description match its manifest.
+
+[[themes]]
+id = "midnight-berry"
+name = "Midnight Berry"
+version = "0.0.1"
+description = "Deep plum backgrounds with berry pink accents."
+base = "themes/midnight-berry.toml"
+
+[[themes.authors]]
+name = "xMimiez"
+id = "0"
+
+[[themes]]
+id = "every-option"
+name = "Every Option"
+version = "0.0.1"
+description = "A reference theme that uses every section astral reads."
+base = "themes/every-option.toml"
+
+[[themes.authors]]
+name = "xMimiez"
+id = "0"
+
+[[icon-packs]]
+id = "chunky-lines"
+name = "Chunky Lines"
+version = "0.0.1"
+description = "Three thick icons to start your own pack from."
+base = "icon-packs/chunky-lines/"
+
+[[icon-packs.authors]]
+name = "xMimiez"
+id = "0"
+
+[[emoji-packs]]
+id = "berry-faces"
+name = "Berry Faces"
+version = "0.0.1"
+description = "A berry coloured grin, heart and sparkles."
+base = "emoji-packs/berry-faces/"
+
+[[emoji-packs.authors]]
+name = "xMimiez"
+id = "0"
+
+[[font-packs]]
+id = "story-book"
+name = "Story Book"
+version = "0.0.1"
+description = "Georgia for reading and Menlo for code, both built into iOS."
+base = "font-packs/story-book/"
+platforms = ["ios"]
+
+[[font-packs.authors]]
+name = "xMimiez"
+id = "0"
+
+[[sound-packs]]
+id = "two-notes"
+name = "Two Notes"
+version = "0.0.1"
+description = "Short two note beeps for messages, mute, deafen and voice joins."
+base = "sound-packs/two-notes/"
+
+[[sound-packs.authors]]
+name = "xMimiez"
+id = "0"
+
+[[shaders]]
+id = "light-bands"
+name = "Light Bands"
+version = "0.0.1"
+description = "Soft bands of light that slide behind your chats."
+base = "shaders/light-bands/"
+
+[[shaders.authors]]
+name = "xMimiez"
+id = "0"
+
+[[bundles]]
+id = "berry-night"
+name = "Berry Night"
+version = "0.0.1"
+description = "A berry theme with matching icons, emoji, sounds, text and moving lights."
+base = "bundles/berry-night/"
+
+[[bundles.authors]]
+name = "xMimiez"
+id = "0"
